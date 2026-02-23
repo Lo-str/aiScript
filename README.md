@@ -1,4 +1,4 @@
-# general.md
+# General Rules
 
 ## AI Learning Assistant — Rule Formatting & Compatibility Guide
 
